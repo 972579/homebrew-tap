@@ -3,9 +3,9 @@
 cask "genimage-mcp" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.1.2"
-  sha256 arm:   "c687b941dcdefa4cb8405cb607d98d7bd29db0ef603a9afa13960c958659f937",
-         intel: "eb207e612ed036d2b3b53c359941ef92556f55de5471e04157592f6a56d8c31e"
+  version "1.1.3"
+  sha256 arm:   "fd8a350bdcfce19216beb6880b087e7cd0269f64559b5ac19a780af0155e4050",
+         intel: "5d29a0e7233654d73d0e6a07cac6d54e7504290952ca4db13d722d363eb46302"
 
   url "https://github.com/972579/open-image-mcp/releases/download/v#{version}/genimage-#{version}-darwin-#{arch}.zip"
   name "GenImage MCP"
